@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #F3E5D7;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+  padding-top:30px;
+}
+
+.main-div {
+  background-color: white;
+  width:900px;
+  height:1700px;
+  border-radius: 10px;
+  padding:40px;
+}
+
+.top-image{
+  width:100%;
+  height:300px;
+  margin-bottom:40px;
+}
+
+.main-text{
+  margin:0;
+}
+
+
+.preparation-time {
+  width: 100%;
+  margin-top:40px;
+  padding: 20px;
+  background-color: #FFF7FB;
+  border-radius: 10px;
+  font-family: 'Montserrat', sans-serif; /* твой шрифт */
+}
+
+.prep-time-headder{
+  color:#7A284E;
+ 
+}
+
+.steps h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+
+
+.preparation-time li {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 18px;
+  color: #5F564D;
+}
+
+.preparation-time .dot {
+  width: 4px;           /* размер точки */
+  height: 4px;
+  background-color: #5F564D; /* цвет точки */
+  border-radius: 50%;     /* круглая точка */
+  margin-right: 32px;     /* расстояние между точкой и текстом */
+  margin-left:-27px;
+}
+
+.ingredients-text{
+  color:#854632;
+}
+
+.dot-second{
+  width: 4px;           /* размер точки */
+  height: 4px;
+  background-color: #854632; /* цвет точки */
+  border-radius: 50%;     /* круглая точка */
+  margin-right: 50px;     /* расстояние между точкой и текстом */
+  margin-left:-27px;
+}
+
+.second-list{
+  padding-left:20px;
+}
+.second-list-li{
+  margin-bottom:10px;
+}
+
+
+
+
+
+
+.instructions {
+  margin-top: 40px;      
+  padding: 20px;         
+  font-family: 'Montserrat', sans-serif;
+  border-bottom-style:solid;
+  border-bottom-width:0.5px;
+  border-bottom-color:#E3DDD7;
+
+  border-top-style:solid;
+  border-top-width:0.5px;
+  border-top-color:#E3DDD7;
+  
+}
+
+.instructions h1 {
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 24px;
+  margin-left:-18px;
+  color:#854632;
+}
+
+
+.instructions ol {
+  padding-left: 40px;  /* space for numbers */
+  margin: 0;
+  margin-left:-35px;
+  font-size: 18px;
+  color:#854632;
+}
+
+.instructions li {
+  margin: 15px 0;      /* space between each step */
+}
+
+.instructions p {
+  color: black;
+  margin-left:20px;
+}
+
+.nutrition h1{
+  margin-bottom: 20px;
+  font-size: 24px;
+  color:#854632;
+
+}
+
+.text{
+  margin-left:30px;
+}
+
+.text-below-nutritions{
+  color:#5F564D;
+}
+
+.nutrition span{
+  color:#854632;
+}
+
+.highlight{
+  margin-left:220px;
+}
+
+
+.highlight1{
+  margin-left:238px;
+}
+
+.highlight2{
+  margin-left:227px;
+}
+
+
+.highlight3{
+  margin-left:249px;
+}
+
+.first-row{
+   border-bottom-style:solid;
+  border-bottom-width:0.5px;
+  border-bottom-color:#E3DDD7;
+  margin-bottom:10px;
+  margin-top:20px;
+}
+
+.second-row{
+   border-bottom-style:solid;
+  border-bottom-width:0.5px;
+  border-bottom-color:#E3DDD7;
+  margin-bottom:10px;
+  margin-top:20px;
+}
+
+.third-row{
+   border-bottom-style:solid;
+  border-bottom-width:0.5px;
+  border-bottom-color:#E3DDD7;
+  margin-bottom:10px;
+  margin-top:20px;
+}
+
+.fourth-row{
+  margin-bottom:10px;
+}
